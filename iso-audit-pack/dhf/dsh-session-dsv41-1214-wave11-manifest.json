@@ -1,0 +1,18 @@
+{
+  "schema": "bespoke-ontology.wave11-dhf-replay.v1",
+  "release_tag": "v1.1.0-wave11-1m-kolmogorov-dumitrescu",
+  "total_lines": 1016,
+  "total_bytes": 25479023,
+  "turns_observed": 4,
+  "turns_completed": 4,
+  "steps": 97,
+  "reasoning_blocks": 97,
+  "reasoning_stream_events": 97,
+  "tool_calls": 192,
+  "peak_context_tokens": 1048577,
+  "cumulative_tokens": 51341521,
+  "total_output_tokens": 260778,
+  "compactions": 0,
+  "session_jsonl_sha512": "5ef73b347f3ad7b1fce79b6f0ca1f1b6bcfb516fc3d0a04690382b5c1d1f03c9487052bb25ce9496eb57dba87019ec026d4ec1bf330818817a8f07f787bc00ca",
+  "replay_md_sha512": "45e49309a3f6d39c867e2dc6f5cc9d8a037d7b35abcbc9af93249e43351e9059bccbe9b90b3f53e74c18456b411f51d7f20c95a673b24f81e9d52be496040293"
+}
