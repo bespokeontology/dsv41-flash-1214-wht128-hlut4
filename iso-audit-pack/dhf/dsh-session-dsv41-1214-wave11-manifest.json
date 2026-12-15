@@ -1,0 +1,17 @@
+{
+  "schema": "bespoke-ontology.wave11-dhf-replay.v1",
+  "release_tag": "v1.0.0-wave11-1214-all-hlut4",
+  "total_lines": 753,
+  "total_bytes": 11684376,
+  "turns_observed": 1,
+  "turns_completed": 1,
+  "steps": 47,
+  "reasoning_blocks": 47,
+  "reasoning_stream_events": 47,
+  "tool_calls": 156,
+  "peak_context_tokens": 0,
+  "total_output_tokens": 0,
+  "compactions": 0,
+  "session_jsonl_sha512": "943922a4e7c60cb567d32771b47c78b2167f8b4b0cf887f9ac3b3e1dfedf667732b98ceb72793e15df37990610ad7931923ce96b1b8122d2c4ceb117f8bae881",
+  "replay_md_sha512": "6c0f5fd08b21c6a5d1d67ad752cd1d42a729fb60e307ea29883c3ad66ed635aa0a01b21ee1974f2e3e8aa7c784467f5815aea6770144fb61ee9029880f36d3b5"
+}
