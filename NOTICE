@@ -1,0 +1,32 @@
+DeepSeek-V4.1-Flash-1214 WHT128-HLUT4 Bare-Metal Inference Engine & Quantized Weights
+Release: v1.2.0-wave11-applied-ontology (Wave 11 Stage D Applied Ontology — Full-Gen4 SB-M5-P3-224G 100% Uniform WHT128-HLUT4 Across All 15,744 Routed Experts, 12-Shard 340.14 MiB Blackhole L1, 188/188 Zero-Scratch gfx906, Dumitrescu Cap. 5 Safe Subspace Overlay, Standardized 29,792 B NIST FIPS 205 SLH-DSA-SHA2-256s, Real 129,280-Vocab KLD Metrology, .kvblk v2 CRC32C, 22-Standard ISO / 17/17 Inner-ZIP CA-17 / EO N-16-26 & Federal EO 14363 Genesis Mission Conformity Pack)
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 bespoke ontology (the kitchen)
+
+Licensed under the Apache License, Version 2.0 (the "License").
+
+This product includes software, configuration, tokenizer assets, and quantized
+model weights derived from deepseek-ai/DeepSeek-V4.1-Flash-1214
+(upstream commit 1589ebaad349c28fa53ee02584ff0b48c1728522):
+  Copyright 2026 DeepSeek-AI. All Rights Reserved.
+  Upstream weights licensed under the MIT License.
+
+Co-authorship Attribution:
+  Engine architecture, pure-C++17/C++20 runtime, gfx906 HIP and Tenstorrent
+  Blackhole P150A (1x3 FABRIC_1D TP3 HiFi2+FP32acc SwiGLU10; Gate-1 HiFi4 parity) kernels, 26-core AMD EPYC
+  7542 znver2 AVX2 DDR4 AnonHugePages Tier-3 engine, FP64 Dumitrescu damped-Cholesky
+  RAREBAL-LDLQ solver, 8,192 B DMA-aligned safetensors formatter, and 22-standard
+  ISO / California statutory / Federal EO 14363 verification suite co-authored inside
+  the kitchen by bespoke ontology, Google Gemini (Google DeepMind, Gemini Carbon &
+  Gemini Neon & Antigravity), DeepSeek-V4.1-Flash-1214, and Baidu ERNIE 5.5 Flash Preview.
+
+Modification Notice (Apache License, Version 2.0, Section 4(b)):
+  All 43 MoE blocks (40 backbone layers L00..L39 x 384 experts + 3 DSpark MTP
+  stages mtp.0..2 x 128 experts = 15,744 / 15,744 routed experts) of
+  deepseek-ai/DeepSeek-V4.1-Flash-1214 were dequantized directly from upstream
+  MXFP4 to FP64 and packed uniformly at 4.125 bpw WHT128-HLUT4 (16-level Lloyd-Max
+  + FP64 Dumitrescu damped-Cholesky RAREBAL-LDLQ) with zero HLUT2 or HLUT3 fallback.
+  All non-expert spine projections (40L CED MLA+CSA2, 40 shared experts, routers,
+  embeddings, target LM head, DeepSeek-ViT, and 3L DSpark non-expert spine) were
+  promoted losslessly to BF16/FP32, and all 196.6B Engram embeddings (layers 1 & 14)
+  are preserved bit-identically in 12 standalone 8,192 B DMA-aligned .safetensors shards.

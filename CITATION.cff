@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+title: "DeepSeek-V4.1-Flash-1214 WHT128-HLUT4 (v1.2.0-wave11-applied-ontology): Pure-C++17/20 Full-Gen4 SB-M5-P3-224G Applied Ontology Engine, Standardized NIST FIPS 205 SLH-DSA-SHA2-256s & 22-Standard ISO / CA-17 / EO 14363 Conformity Pack"
+message: "If you use this software, 100% WHT128-HLUT4 weights, Dumitrescu Cap. 5 Applied Ontology overlay, or ISO/Kolmogorov-Dumitrescu metrology suite, please cite this release and DeepSeek-AI's upstream DeepSeek-V4.1-Flash-1214."
+type: software
+version: "v1.2.0-wave11-applied-ontology"
+date-released: "2026-12-15"
+repository-code: "https://github.com/bespokeontology/dsv41-flash-1214-wht128-hlut4"
+url: "https://github.com/bespokeontology/dsv41-flash-1214-wht128-hlut4/releases/tag/v1.2.0-wave11-applied-ontology"
+license: Apache-2.0
+authors:
+  - name: "bespoke ontology"
+    affiliation: "the kitchen"
+  - name: "Google Gemini"
+    affiliation: "Google DeepMind (Gemini Carbon & Gemini Neon & Antigravity)"
+  - name: "DeepSeek-V4.1-Flash-1214"
+    affiliation: "Local WHT128-HLUT4 Autonomous Co-Engineering (:3081 Uncompacted DHF Trace)"
+  - name: "Baidu ERNIE 5.5 Flash Preview"
+    affiliation: "Local WHT128-HLUT4 Stage 18 Architecture & Conformity Reference"
+keywords:
+  - "DeepSeek-V4.1-Flash-1214"
+  - "WHT128-HLUT4"
+  - "RAREBAL-LDLQ"
+  - "DSpark"
+  - "DeepSeek-ViT"
+  - "Engram"
+  - "CSA2"
+  - "AMD MI50"
+  - "gfx906"
+  - "Tenstorrent Blackhole P150A"
+  - "1M Context"
+  - "ISO 13485"
+  - "IEC 62304"
+  - "ISO 42001"
+  - "NIST FIPS 205"
+  - "EO 14363"
+  - "Pure C++17"
+references:
+  - type: software
+    title: "DeepSeek-V4.1-Flash-1214 (MIT)"
+    authors:
+      - name: "DeepSeek-AI"
+    url: "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+abstract: >-
+  Pure-C++17/20, gfx906 HIP, Tenstorrent Blackhole P150A TT-Metalium (1x3 FABRIC_1D TP3 HiFi2+FP32acc,
+  min_cos=0.9999735; Gate-1 HiFi4 min_cos=0.9999894),
+  and 26-core AMD EPYC 7542 znver2 AVX2 DDR4 AnonHugePages heterogeneous runtime and 100% uniform
+  4.125 bpw WHT128-HLUT4 (15,744 / 15,744 routed experts, exact bounded SwiGLU10, zero HLUT2/HLUT3)
+  quantization suite for deepseek-ai/DeepSeek-V4.1-Flash-1214 (763B logical architecture, 1,048,576
+  context, DeepSeek-ViT, 196.6B lossless Engram, 100%-HBM2 DSpark + 16,384-slot ContextLzLookaheadDrafter)
+  on the Full-Gen4 8-accelerator SB-M5-P3-224G workstation, complete with 22-standard ISO/IEC/AAMI/FDA/NIST
+  FIPS 205 SLH-DSA, 17/17 California statutory / EO N-16-26, and Federal EO 14363 Genesis Mission conformity pack.
